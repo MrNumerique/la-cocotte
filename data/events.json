@@ -1,0 +1,48 @@
+[
+  {
+    "id": "1",
+    "title": "Atelier découverte smartphone",
+    "date": "2026-07-05",
+    "time": "10:00",
+    "location": "La Cocotte — salle atelier",
+    "description": "Apprenez à maîtriser les bases de votre smartphone : appels, messages, photos et applications du quotidien. Ouvert à tous, sans prérequis."
+  },
+  {
+    "id": "2",
+    "title": "Permanence numérique",
+    "date": "2026-07-08",
+    "time": "14:00",
+    "location": "La Cocotte",
+    "description": "Vous avez des démarches en ligne à effectuer ? Impôts, CAF, Ameli… Venez avec vos questions, nos animateurs vous accompagnent."
+  },
+  {
+    "id": "3",
+    "title": "Initiation impression 3D",
+    "date": "2026-07-15",
+    "time": "09:30",
+    "location": "FabLab — La Cocotte",
+    "description": "Découvrez le FabLab et ses machines. Au programme : présentation de l'imprimante 3D, démonstration en direct et fabrication d'un premier objet."
+  },
+  {
+    "id": "e4685f2d-bfaf-4f23-92f4-48bcc2066778",
+    "title": "Foire à la Saucisse",
+    "date": "2026-06-30",
+    "time": "20:50",
+    "location": "La Cocotte"
+  },
+  {
+    "id": "c2b85883-cbd5-466f-a69f-6baa9c994983",
+    "title": "Atelier Code",
+    "date": "2026-06-29",
+    "time": "09:00"
+  },
+  {
+    "id": "8f535f3b-416b-4fb0-9828-4734b9201a9b",
+    "title": "test",
+    "date": "2026-07-01",
+    "time": "21:01",
+    "location": "test",
+    "description": "testestestesgdfbvefebv qergqegrfe",
+    "image": "/uploads/events/c8d6dc5b-9790-4834-ac95-8b3bce0f9dc0.png"
+  }
+]
