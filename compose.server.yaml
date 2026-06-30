@@ -1,0 +1,22 @@
+services:
+  la-cocotte:
+    image: ghcr.io/mrnumerique/la-cocotte:latest
+    container_name: la-cocotte
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - /data/docker/volumes/la-cocotte/data:/app/data
+      - /data/docker/volumes/la-cocotte/uploads:/app/public/uploads
+    networks:
+      - proxy
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=proxy
+      - traefik.http.routers.la-cocotte.rule=Host(`cocotte.nelsonlab.fr`)
+      - traefik.http.routers.la-cocotte.entrypoints=web
+      - traefik.http.services.la-cocotte.loadbalancer.server.port=3000
+
+networks:
+  proxy:
+    external: true
